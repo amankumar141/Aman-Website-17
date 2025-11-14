@@ -9,9 +9,13 @@
     <div class="container">
         <h1 class="heart">Happy Anniversary, My Love!</h1>
         <p>This is for you, with all my heart.</p>
-        <audio autoplay loop>
+
+        <!-- Background Music -->
+        <audio id="bg-music" autoplay loop>
             <source src="/static/music/romantic.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
         </audio>
+
         <nav>
             <a href="/story">Our Story</a> |
             <a href="/gallery">Gallery</a> |
@@ -19,6 +23,8 @@
             <a href="/surprise">Surprise</a>
         </nav>
     </div>
+
+    <!-- Floating Hearts -->
     <div id="heart-container"></div>
     <script src="/static/js/hearts.js"></script>
 </body>
